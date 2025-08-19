@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1031116475329",
+    "project_id": "pan-pe-loan-53c2f",
+    "storage_bucket": "pan-pe-loan-53c2f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031116475329:android:dd67c84584d2e04adbbd40",
+        "android_client_info": {
+          "package_name": "com.example.loan_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTGq-br66t9-1xcsneJwEmas1UG0Ey-y0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
